@@ -1,0 +1,9 @@
+<resources>
+    <style name="FiestaTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fiestaPrimary</item>
+        <item name="colorPrimaryVariant">@color/fiestaAccent</item>
+        <item name="colorSecondary">@color/fiestaSecondary</item>
+        <item name="android:textColor">@color/fiestaText</item>
+        <item name="android:fontFamily">@font/montserrat</item>
+    </style>
+</resources>

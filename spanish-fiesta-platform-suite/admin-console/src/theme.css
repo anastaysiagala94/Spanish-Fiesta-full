@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap');
+
+:root {
+  --fiesta-primary: #FDD835;
+  --fiesta-accent: #E53935;
+  --fiesta-secondary: #43A047;
+  --fiesta-neutral: #FFFFFF;
+  --fiesta-text: #212121;
+}
+
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(90deg, #FDD835 0%, #FFF 100%);
+  color: var(--fiesta-text);
+}

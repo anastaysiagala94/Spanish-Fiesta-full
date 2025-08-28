@@ -1,0 +1,7 @@
+<resources>
+    <color name="fiestaPrimary">#FDD835</color>
+    <color name="fiestaAccent">#E53935</color>
+    <color name="fiestaSecondary">#43A047</color>
+    <color name="fiestaNeutral">#FFFFFF</color>
+    <color name="fiestaText">#212121</color>
+</resources>

@@ -1,0 +1,6 @@
+[Mascot bounces in]
+Mascot: "Hola, amigos!"
+On-screen text: "Word: Fiesta"
+Audio: Native voice pronouncing "Fiesta"
+Mascot: "It means 'party' in Spanish! 🎉"
+[Quick mascot dance, ends with logo]

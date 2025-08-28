@@ -1,0 +1,40 @@
+# Spanish Fiesta GitHub Repo Structure
+# Use this guide to organize your folders before uploading to GitHub.
+# Each folder includes a short comment to clarify its purpose.
+
+spanish-fiesta/
+├── README.md                  # Project overview, setup instructions, and contributor guide
+├── LICENSE                    # Open source license (e.g., MIT, GPL)
+├── .github/                   # GitHub workflows, issue templates, and PR templates
+│   ├── workflows/             # CI/CD actions (e.g., build, test, deploy)
+│   └── ISSUE_TEMPLATE.md      # Contributor issue template
+├── web-app/                   # Web frontend code (React, Vue, etc.)
+│   ├── public/                # Static assets (images, icons, etc.)
+│   ├── src/                   # Source code (components, pages, styles)
+│   └── index.html             # Entry point for the web app
+├── mobile-app/                # Android app code (Kotlin or Flutter)
+├── ios-app/                   # iOS app code (Swift or Flutter)
+├── bots/                      # Chatbot logic and integrations (Telegram, Discord, etc.)
+├── extensions/                # Browser extensions (Chrome, Firefox)
+├── admin-console/             # Admin dashboard for managing content, users, and analytics
+├── assets/                    # Shared graphics, videos, audio, and localization files
+│   ├── images/                # Logos, icons, illustrations
+│   ├── videos/                # Tutorials, promos, walkthroughs
+│   ├── audio/                 # Sound effects, voiceovers
+│   └── localization/          # Translations and i18n files
+├── games/                     # Game modules (HTML5, Unity, etc.)
+│   ├── trivia/                # Bilingual trivia games
+│   ├── puzzles/               # Word puzzles and logic games
+│   └── arcade/                # Fast-paced interactive games
+├── onboarding/                # Tooltips, walkthroughs, and asset packs for new users
+├── qa/                        # QA matrices, test cases, and accessibility audits
+├── branding/                  # Logos, banners, fonts, and style guides
+├── docs/                      # Technical documentation and contributor guides
+└── scripts/                   # Utility scripts for setup, deployment, and automation
+
+# Upload Instructions:
+# 1. Create a new GitHub repo named "spanish-fiesta"
+# 2. Clone it locally: git clone https://github.com/your-username/spanish-fiesta.git
+# 3. Copy this folder structure into the cloned repo
+# 4. Add files to each folder as needed
+# 5. Commit and push: git add . && git commit -m "Initial structure" && git push origin

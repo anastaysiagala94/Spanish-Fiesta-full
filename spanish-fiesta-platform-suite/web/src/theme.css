@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(135deg, #FDD835 0%, #FFFFFF 100%);
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #212121;
+}
+header {
+  background: #E53935;
+  color: #FFF;
+  padding: 30px;
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 8px 24px rgba(229,57,53,0.16);
+  text-align: center;
+}
+nav {
+  background: #43A047;
+  color: #FFF;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  padding: 14px 0;
+  font-size: 1.2em;
+}
+.button {
+  background: #FDD835;
+  color: #E53935;
+  font-weight: bold;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(253,216,53,0.18);
+  transition: background 0.2s;
+}
+.button:hover {
+  background: #E53935;
+  color: #FFF;
+}
+.card {
+  background: #FFF;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(67,160,71,0.12);
+  padding: 24px;
+  margin: 18px 0;
+}
+footer {
+  background: #E53935;
+  color: #FFF;
+  text-align: center;
+  padding: 18px 0;
+  border-radius: 18px 18px 0 0;
+}

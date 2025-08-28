@@ -1,0 +1,7 @@
+[
+  { "time": 0.00, "viseme": "rest" },
+  { "time": 0.08, "viseme": "A" },
+  { "time": 0.25, "viseme": "O" },
+  { "time": 0.42, "viseme": "E" },
+  ...
+]
